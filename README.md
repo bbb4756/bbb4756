@@ -1,85 +1,17 @@
-<h1 align=center>
-  👋 Hi, I'm Gyuri Kim.
-</h1>
+# 김규리 · Frontend Engineer
 
-![header](https://capsule-render.vercel.app/api?type=wave&color=D999FF&height=300&section=header&text=Gyuri%20Kim%20github%20&fontSize=70&textBg=noneg&fontColor=ffffff)
+React와 Next.js로 웹 서비스를, React Native로 모바일 앱을 개발합니다.  
+지금은 지역 기반 소셜 플랫폼 **온닫이**에서 사용자 웹과 WebView 하이브리드 앱, 관리자 도구를 만들고 있습니다.
 
-<!--
-**bbb4756/bbb4756** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[포트폴리오](https://gyurikim.netlify.app/) · [포트폴리오 소스 코드](https://github.com/bbb4756/Portfolio)
 
-Here are some ideas to get you started:
+## 프로젝트
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[온닫이](https://gyurikim.netlify.app/projects/ondaji)** — Android WebView에서 지도를 움직일 때마다 화면이 깜빡였습니다. 하드웨어 가속을 유지하면서 지도 이동 애니메이션을 직접 구현해 해결했습니다.
+- **[연애 자폭 패턴 테스트](https://gyurikim.netlify.app/projects/gyeolgwamisang)** — 분석 알고리즘 설계부터 결제 연동과 출시까지 혼자 맡았습니다. 분석 방식이 바뀌어도 구매자가 처음 받은 리포트를 다시 볼 수 있도록 구매 시점의 결과와 원고를 저장했습니다.
+- **[돈방석](https://gyurikim.netlify.app/projects/donbangseok)** — React Native 리워드 앱의 Android 출시와 운영을 맡았습니다. 백엔드 개발자와 함께 리뷰 목록에 커서 기반 페이지네이션을 적용해 로딩 시간을 2.1초에서 0.9초로 줄였습니다.
 
+## 포트폴리오 구현
 
-
-
-<h1 align=center> 🔧 Tech Stack 🔧</h1>
-<br>
-
-<h3 align=center> 1️⃣ Server</h3>
-
-<div align=center>
-  <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon%20aws&logoColor=white">
-</div>
-
-<h3 align=center> 2️⃣ Language </h3>
-<div align=center>
-  <img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=black">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=black">
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-38A1CE?style=for-the-badge&logo=python&logoColor=white">
-
-  
-  
-  
-</div>
-
-<h3 align=center> 3️⃣ Library & Framework </h3>
-<div align=center>
-    <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Recoil-000000?style=for-the-badge&logo=recoil&logoColor=white">
-    <img src="https://img.shields.io/badge/ReduxSaga-999999?style=for-the-badge&logo=redux%20saga&logoColor=white">
-    <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
-    
-    
- 
-</div>
-
-<h3 align=center> 4️⃣ Dev Environment</h3>
-<div align=center>
-  <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=black">
-</div>
-
-
-
-<h3 align=center> 5️⃣ SCM</h3>
-<div align=center>
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-1817172?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white">
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white">
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white">
-  
-</div>  
-
-<div align=center>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bbb4756&layout=compact"><br><br>
-</div>
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bbb4756&layout=compact&theme=buefy) -->
+- [영상 미리보기](https://github.com/bbb4756/Portfolio/blob/main/src/components/MediaStage.tsx) — 포스터가 있는 영상은 목록에서 이미지로 먼저 보여주고, 재생이 필요할 때 영상 파일을 불러옵니다.
+- [프로젝트 상세 화면 테스트](https://github.com/bbb4756/Portfolio/blob/main/scripts/qa-relationship-case-study.mjs) — 프로젝트 이름과 이미지를 화면에 맞게 바꾸는 과정에서 CMS 원본이나 다른 프로젝트의 데이터가 달라지지 않는지 검사합니다.
